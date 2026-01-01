@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_about"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="About" />
+
+    <item
+        android:id="@+id/nav_course"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Course" />
+
+    <item
+        android:id="@+id/nav_quiz"
+        android:icon="@android:drawable/ic_menu_help"
+        android:title="Quiz" />
+
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Progress" />
+
+    <item
+        android:id="@+id/nav_forum"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Forum" />
+
+    <item
+        android:id="@+id/nav_stories"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Stories" />
+
+</menu>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Final</string>
+
+    <!-- Stories & Posts -->
+    <string name="stories_posts_title">Stories &amp; Posts</string>
+    <string name="add_story">Add Story</string>
+    <string name="add_post">Add Post</string>
+
+    <!-- About Us -->
+    <string name="about_description">
+        Brainy World is an educational app for learning programming.
+    </string>
+
+    <string name="about_short_description">
+        This app provides an opportunity to learn programming through interactive courses and quizzes.
+    </string>
+
+    <string name="app_features">App Features:</string>
+
+    <string name="feature_courses">Interactive Educational Courses</string>
+    <string name="feature_quizzes">Quizzes to Evaluate Progress</string>
+    <string name="feature_updates">Content Updated Regularly</string>
+    <string name="feature_support">Fast Technical Support</string>
+
+    <string name="message_from_team">Message from the Team:</string>
+
+    <string name="about_message">
+        At Brainy World, we always strive to offer the best learning experience for programming.
+    </string>
+
+    <string name="about_thanks">
+        Thank you for using Brainy World! We are here to support you in your programming journey.
+    </string>
+    <string name="title_activity_course_content">CourseContentActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CustomContainerView">
+        <attr name="ccvName" format="string"/>
+        <attr name="ccvBackgroundColor" format="color"/>
+    </declare-styleable>
+</resources>
